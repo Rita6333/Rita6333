@@ -43,7 +43,7 @@
       <br>
       <img src="https://cdn.simpleicons.org/swift/6CB6FF" height="26" alt="Swift" />
       &nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/macos/6CB6FF" height="26" alt="macOS" />
+      <img src="https://api.iconify.design/mdi:apple.svg?color=%236CB6FF" height="26" alt="Apple" />
       <br><br>
       <strong>Apple 平台</strong><br>
       Swift · Objective-C · dylib
