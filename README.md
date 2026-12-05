@@ -19,8 +19,8 @@
 
 <p align="center">
   <big>
-    Focused on <strong>C / C++</strong>, <strong>Java</strong>, and <strong>CSS</strong> development, with proficiency in <strong>Swift</strong> and <strong>Objective-C</strong>.<br>
-    Specialized in <strong>DLL Reverse Engineering</strong>, <strong>DEP</strong>, and <strong>dylib</strong>.
+    Focused on <strong>C / C++</strong>, <strong>Java</strong>, and <strong>CSS</strong> development, with proficiency in <strong>Swift</strong> and <strong>Objective-C</strong><br>
+    Specialized in <strong>DLL Reverse Engineering</strong>, <strong>DEP</strong>, and <strong>dylib</strong>
   </big>
 </p>
 
