@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://i.imgur.com/MYS2ku9.png" width="112" height="112" style="border-radius: 50%;" alt="Rita Logo" />
+  <img src="https://i.imgur.com/MYS2ku9.png" width="112" height="112" alt="Rita Logo" />
   <br>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=2800&pause=1000&color=6CB6FF&center=true&vCenter=true&width=640&height=54&lines=Hi%2C+I'm+Rita;C+%2F+C%2B%2B+%7C+Java+%7C+CSS+%7C+Apple+Platform;Reverse+Engineering+%7C+DLL+%7C+DEP+%7C+dylib" alt="Typing SVG" />
 </div>
