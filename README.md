@@ -11,7 +11,7 @@
   </a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://truckersmp.com/user/5672082">
-    <img src="https://truckersmp.com/assets/img/avatar.png" height="16" alt="TruckersMP" />
+    <img src="https://truckersmp.com/assets/img/truckersmp-logo-sm.png" height="16" alt="TruckersMP" />
     <strong>TruckersMP</strong>
   </a>
 </p>
@@ -43,7 +43,7 @@
       <br>
       <img src="https://cdn.simpleicons.org/swift/6CB6FF" height="26" alt="Swift" />
       &nbsp;&nbsp;
-      <span style="font-size:26px;">🍎</span>
+      <img src="https://cdn.simpleicons.org/macos/6CB6FF" height="26" alt="macOS" />
       <br><br>
       <strong>Apple 平台</strong><br>
       Swift · Objective-C · dylib
